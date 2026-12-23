@@ -14,3 +14,4 @@ admin
 product
 accounts
 delivery
+jackets
