@@ -9,3 +9,4 @@ watchs
 belt
 shoes
 skirt
+top and jeans
