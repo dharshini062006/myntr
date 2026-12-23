@@ -15,3 +15,4 @@ product
 accounts
 delivery
 jackets
+kurti
