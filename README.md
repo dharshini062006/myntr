@@ -7,3 +7,4 @@ women cloth and fashion
 mens fashion
 watchs
 belt
+shoes
